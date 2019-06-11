@@ -1,0 +1,52 @@
+* Youtube: https://www.youtube.com/channel/UC8e8hmFGT45m2OdzawOC6Iw
+* Vimeo: https://vimeo.com/denatranbr
+* Blogspot: https://denatranorg.blogspot.com/
+* Facebook: https://www.facebook.com/denatranorg
+* Pinterest: https://br.pinterest.com/brdenatran/
+* Twitter: https://twitter.com/DenatranOrg
+* Linkedin: https://www.linkedin.com/in/diana-osnir/
+* Wordpress: http://denatranorg.car.blog/
+* Gravatar: https://pt.gravatar.com/denatran
+* Tumblr: https://denatranbr.tumblr.com/
+* Weebly: https://denatranorg.weebly.com/
+* Diigo: https://www.diigo.com/profile/denatran
+* Drive: https://drive.google.com/drive/folders/1jg0DuVQ-m0ude3Krg5L9zPnjZ3CuWd-C?usp=sharing
+* Dropbox: https://www.dropbox.com/sh/lcrrkelyvk3muw9/AABVQMXrKB5JipRWFUTJseBFa?dl=0
+* App Box: https://app.box.com/s/rdwe4du7zlf6s4wxobok5bla1ea3egri
+* OneNote: https://1drv.ms/o/s!ArvnTcK1jR-kcIJpzSiHRqv0iA8
+* Evernote: https://www.evernote.com/pub/brdenatran/atualizacoes
+* Newsblur: http://newsblur.com/site/7492835/denatran
+* Flickr: https://www.flickr.com/photos/181782558@N05/
+* 500px: https://500px.com/diosnir
+* Git Hub: https://github.com/brdenatran/home/wiki
+* Instapaper: https://www.instapaper.com/p/denatran
+* Get Pocket: https://getpocket.com/@denatran
+* Jimdofree: https://denatran.jimdofree.com/
+* Mypressonline: http://denatran.mypressonline.com/
+* 000webhostapp: https://denatranorg.000webhostapp.com/
+* About.me: https://about.me/denatran
+* Change.org: https://www.change.org/p/todos-por-mais-facilidade-na-hora-de-conferir-a-documenta%C3%A7%C3%A3o-do-veiculo
+* Colour Lovers: https://www.colourlovers.com/lover/denatran
+* Disqus: https://disqus.com/by/denatran/
+* Empreendemia: http://www.empreendemia.com.br/e/denatran
+* Folkd: http://www.folkd.com/user/denatran
+* Minds: https://www.minds.com/denatran
+* Negocio.site: https://denatranorg.business.site/
+* Flipboard: https://flipboard.com/@Denatran
+* Site.Google: https://sites.google.com/site/denatranoficial/
+* Womenalia: https://www.womenalia.com/es/wo/denatran-org
+* Typepad: https://profile.typepad.com/denatranorg
+* IFTTT: https://ifttt.com/p/brdenatran
+* Feedburner: http://feeds.feedburner.com/denatran
+* Reddit: https://www.reddit.com/user/denatranorg
+* Nimbus: https://nimb.ws/3yaXkI
+* Feedspot: https://www.feedspot.com/folder/1100619
+* Inoreader: https://www.inoreader.com/bundle/0014cd63e881
+* Toodledo: https://www.toodledo.com/public/td5cf533c708bc6/0/0/list.html
+* Quip: https://quip.com/apwwA1ClItWi
+* Trello: https://trello.com/b/WJnYyEBH/denatran-news
+* Specificfeeds: https://www.specificfeeds.com/denatran
+* Bit.ly http://bit.ly/denatran
+* Tinyurl: https://tinyurl.com/denatran
+* Is.Gd: https://is.gd/denatran
+* Bit.do: http://bit.do/denatran
